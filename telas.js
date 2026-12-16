@@ -10,7 +10,6 @@ const telasPorCategoria = {
         { nombre: "Kuromi",           codigo: "M-021", archivo: "Kuromi-03.jpeg" },
         { nombre: "Tinkerbell",       codigo: "M-022", archivo: "Tinkerbell-01.jpeg" },
         { nombre: "Kuromi",           codigo: "M-023", archivo: "Kuromi-02.jpeg" },
-        { nombre: "Mariposas",        codigo: "M-024", archivo: "Mariposas-02.jpeg" },
         { nombre: "Peppa Pig",        codigo: "M-025", archivo: "Peppa-01.jpeg" },
         { nombre: "Flores",           codigo: "M-026", archivo: "Flores-05.jpeg" },
         { nombre: "Kuromi",           codigo: "M-027", archivo: "Kuromi-01.jpeg" },
