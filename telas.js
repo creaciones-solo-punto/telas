@@ -50,7 +50,6 @@ const categorias = {
     todas:   "Todas",
     nina:    "Niña",
     nino:    "Niño",
-    navidad: "Navidad"
 };
 
 const telas = [];
