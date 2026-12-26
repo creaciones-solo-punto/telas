@@ -43,16 +43,6 @@ const telasPorCategoria = {
         { nombre: "Paw Patrol",       codigo: "H-026", archivo: "Paw Patrol-03.jpeg" },
         { nombre: "Minecraft",        codigo: "H-027", archivo: "Minecraft-02.jpeg" },
         { nombre: "Minecraft",        codigo: "H-028", archivo: "Minecraft-01.jpeg" }
-    ],
-
-    navidad: [
-        { nombre: "Santa Claus",      codigo: "N-002", archivo: "Colacho-02.jpeg" },
-        { nombre: "Cuadros",          codigo: "N-003", archivo: "Cuadros-01.jpeg" },
-        { nombre: "Muñeco de Nieve",  codigo: "N-007", archivo: "Muñeco de Nieve-01.jpeg" },
-        { nombre: "Paw Patrol",       codigo: "N-008", archivo: "Paw Patrol-02.jpeg" },
-        { nombre: "Renos",            codigo: "N-009", archivo: "Renos-01.jpeg" },
-        { nombre: "Cuadros Verdes",   codigo: "N-010", archivo: "CuadrosVerdes.jpeg" },
-        { nombre: "Stitch Navidad",   codigo: "N-011", archivo: "StitchNavidad-01.jpeg" }
     ]
 };
 
